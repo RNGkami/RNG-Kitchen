@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'GabrielWeiss';
+    src: url(fonts/GABRWFFR.TTF);
+}
+
+body{
+    background-image: url(layout_ast/Home.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+p2{
+    font-family: 'GabrielWeiss';
+    line-height: 2;
+}
+
+div{
+    border: none;
+    height: 280px;
+    width: auto;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}

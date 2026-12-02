@@ -1,0 +1,20 @@
+body{
+    background-image: url(layout_ast/lvl3_blue.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.gallery{
+    display: inline-block;
+}
+
+div{
+    position: fixed;
+    transform: translate(420px, 100px);
+    border: none;
+    height: 580px;
+    width: 630px;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}

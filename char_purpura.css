@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'GabrielWeiss';
+    src: url(fonts/GABRWFFR.TTF);
+}
+
+div{
+    font-family: 'GabrielWeiss';
+    line-height: 30px;
+}
+
+body{
+    background-image: url(layout_ast/lvl3_red.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}

@@ -1,0 +1,10 @@
+body{
+    background-image: url(layout_ast/lvl1.png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+div{
+    filter: drop-shadow(20px, 20px red);
+}
